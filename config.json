@@ -255,9 +255,6 @@
         "172.18.0.1/30"
       ],
       "auto_route": true,
-      "loopback_address": [
-        "10.7.0.1"
-      ],
       "strict_route": true,
       "stack": "mixed",
       "udp_mapping": "endpoint_independent",
