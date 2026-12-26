@@ -53,7 +53,7 @@
         "clash_mode": "Global",
         "action": "route",
         "server": "dns_proxy",
-        "client_subnet": "62.204.54.1",
+        "client_subnet": "45.150.164.1",
         "rewrite_ttl": 64
       },
       {
@@ -90,13 +90,13 @@
         ],
         "action": "route",
         "server": "dns_proxy",
-        "client_subnet": "62.204.54.1",
+        "client_subnet": "45.150.164.1",
         "rewrite_ttl": 64
       },
       {
         "clash_mode": "Rule",
         "action": "route-options",
-        "client_subnet": "62.204.54.1",
+        "client_subnet": "45.150.164.1",
         "rewrite_ttl": 64
       }
     ],
@@ -282,7 +282,7 @@
     {
       "type": "anytls",
       "tag": "🛰IPV6️⃣",
-      "server": "2604:9cc0:0000:bc94::1",
+      "server": "2604:9cc0:f::210",
       "server_port": 443,
       "password": "0V7Gl/wEWS9FV0Br1NMmIWmBV9yRn93/o5DRl2bvnQo=",
       "tls": {
