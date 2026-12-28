@@ -282,7 +282,7 @@
     {
       "type": "anytls",
       "tag": "🛰IPV6️⃣",
-      "server": "2604:9cc0:f::210",
+      "server": "2604:9cc0:1c85::a",
       "server_port": 443,
       "password": "0V7Gl/wEWS9FV0Br1NMmIWmBV9yRn93/o5DRl2bvnQo=",
       "tls": {
